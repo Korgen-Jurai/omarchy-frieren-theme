@@ -1,6 +1,6 @@
 # Omarchy Frieren Theme
 
-Frieren is a dusk-lit palette sampled directly from the *Frieren: Beyond Journey's End* wallpaper: deep indigo-navy background, soft periwinkle-lavender accents, and a warm peach-orange glow lifted from the sunset behind the World Tree. Window gaps, corner rounding, and animations are matched to the X-1632 theme (`gaps_in = 6`, `gaps_out = 8`, `rounding = 22`, `rounding_power = 1`).
+Frieren is a dusk-lit palette sampled directly from the *Frieren: Beyond Journey's End* wallpaper: deep indigo-navy background, soft periwinkle-lavender accents, and a warm peach-orange glow lifted from the sunset behind the World Tree. Window gaps, corner rounding, and animations are matched to the X-1632 theme (`gaps_in = 6`, `gaps_out = 8`, `rounding = 8`, `rounding_power = 1`).
 
 ## Preview
 
